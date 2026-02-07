@@ -61,4 +61,4 @@ def main(filepath: str) -> None:
 
 
 if __name__ == '__main__':
-    main(filepath='data/TEST.md')
+    main(filepath='README.md')

@@ -3,8 +3,8 @@ o script busca traduzir arquivos markdown para html. feito com o objetivo de sim
 
 ## dependências
 o projeto é baseado em:
-- `python 3.10+`;
-- `pytest`, para testes automatizados.
+- **python** 3.10+;
+- **pytest**, para testes automatizados.
 
 para iniciá-lo, é necessário rodar o comando:
 ```
