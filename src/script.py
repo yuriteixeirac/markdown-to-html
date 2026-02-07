@@ -52,7 +52,7 @@ def main(filepath: str) -> None:
             last_element = current_element
     
 
-    with open('data/TEST.html', 'w') as file:
+    with open('data/index.html', 'w') as file:
         content = [line.__str__() for line in final_content]
         for line in content:
             if line is None:
